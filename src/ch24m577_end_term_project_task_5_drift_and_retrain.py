@@ -124,6 +124,7 @@ print("Report Generated")
 #Calling for retraining of the model if there are flagged columns i.e if there is drift
 if len(flagged_columns) > 0:
     print("\nDrift detected -> retraining with DVC")
+    subprocess.run(["dvc", "repro", "preprocess"], cwd=str(directory_path), check=True)
     subprocess.run(["dvc", "repro", "train"], cwd=str(directory_path), check=True)
     print("Retraining completed.")
 else:
