@@ -1,0 +1,20 @@
+# Bytecode / OS
+__pycache__/
+*.pyc
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Spark junk
+spark-warehouse/
+derby.log
+metastore_db/
+
+# DVC cache stays outside git; .dvc files ARE committed
+**/.dvc/cache/
+.dvc/tmp/
+
+# Env files / secrets
+.env

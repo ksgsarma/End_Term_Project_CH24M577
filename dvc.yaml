@@ -1,0 +1,31 @@
+stages:
+  preprocess:
+    cmd: python src/ch24m577_end_term_project_task_1.py
+    deps:
+      - src/ch24m577_end_term_project_task_1.py
+      - data/raw/train.csv
+      - data/raw/test.csv
+    outs:
+      - data/processed/titanic_train_processed.parquet
+      - data/processed/titanic_test_processed.parquet
+
+  train:
+    cmd: python src/ch24m577_end_term_project_task_2_3.py
+    deps:
+      - src/ch24m577_end_term_project_task_2_3.py
+      - data/processed/titanic_train_processed.parquet
+    outs:
+      - metrics/feature_importance.csv
+      - metrics/confusion_matrix.csv
+      - models/
+    metrics:
+      - metrics/metrics.json
+  
+  drift_and_retrain:
+    cmd: python src/ch24m577_end_term_project_task_5_drift_and_retrain.py
+    deps:
+      - src/ch24m577_end_term_project_task_5_drift_and_retrain.py
+      - data/raw/train.csv
+      - data/raw/test.csv
+    outs:
+      - artifacts/drift_report.txt

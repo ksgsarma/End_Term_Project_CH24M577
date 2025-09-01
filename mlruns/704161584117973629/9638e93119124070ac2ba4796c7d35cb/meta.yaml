@@ -1,0 +1,14 @@
+artifact_uri: file:///mnt/c/Users/ksgsa/End_Term_Project/mlruns/704161584117973629/9638e93119124070ac2ba4796c7d35cb/artifacts
+end_time: 1756666652874
+entry_point_name: ''
+experiment_id: '704161584117973629'
+lifecycle_stage: active
+run_id: 9638e93119124070ac2ba4796c7d35cb
+run_name: polite-whale-358
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756666629455
+status: 3
+tags: []
+user_id: ksgsa

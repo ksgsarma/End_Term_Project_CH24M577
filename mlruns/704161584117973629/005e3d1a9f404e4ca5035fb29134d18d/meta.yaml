@@ -1,0 +1,14 @@
+artifact_uri: file:///mnt/c/Users/ksgsa/End_Term_Project/mlruns/704161584117973629/005e3d1a9f404e4ca5035fb29134d18d/artifacts
+end_time: 1756667628939
+entry_point_name: ''
+experiment_id: '704161584117973629'
+lifecycle_stage: active
+run_id: 005e3d1a9f404e4ca5035fb29134d18d
+run_name: tasteful-tern-137
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756667605751
+status: 3
+tags: []
+user_id: ksgsa

@@ -1,0 +1,14 @@
+artifact_uri: file:///mnt/c/Users/ksgsa/End_Term_Project/mlruns/704161584117973629/74c20aee28ca4883b7cba634d91d3a17/artifacts
+end_time: 1756670023108
+entry_point_name: ''
+experiment_id: '704161584117973629'
+lifecycle_stage: active
+run_id: 74c20aee28ca4883b7cba634d91d3a17
+run_name: gaudy-turtle-517
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756669999821
+status: 3
+tags: []
+user_id: ksgsa

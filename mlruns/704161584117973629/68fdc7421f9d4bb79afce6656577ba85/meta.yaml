@@ -1,0 +1,14 @@
+artifact_uri: file:///mnt/c/Users/ksgsa/End_Term_Project/mlruns/704161584117973629/68fdc7421f9d4bb79afce6656577ba85/artifacts
+end_time: 1756669311872
+entry_point_name: ''
+experiment_id: '704161584117973629'
+lifecycle_stage: active
+run_id: 68fdc7421f9d4bb79afce6656577ba85
+run_name: amazing-mouse-13
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756669310361
+status: 4
+tags: []
+user_id: ksgsa

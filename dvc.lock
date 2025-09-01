@@ -1,0 +1,89 @@
+schema: '2.0'
+stages:
+  preprocess:
+    cmd: python src/ch24m577_end_term_project_task_1.py
+    deps:
+    - path: data/raw/test.csv
+      hash: md5
+      md5: 2e047fb63e95fa84413531a4acd63c0f
+      size: 15539
+      isexec: true
+    - path: data/raw/train.csv
+      hash: md5
+      md5: 2309cc5f04782ed9bb6016d9f4e381cf
+      size: 61194
+      isexec: true
+    - path: src/ch24m577_end_term_project_task_1.py
+      hash: md5
+      md5: 91db650f809a07de640bc518387930d3
+      size: 4512
+      isexec: true
+    outs:
+    - path: data/processed/titanic_test_processed.parquet
+      hash: md5
+      md5: 46fd18de9f1cc3887f4ee6cc078c59ea.dir
+      size: 13911
+      nfiles: 4
+    - path: data/processed/titanic_train_processed.parquet
+      hash: md5
+      md5: c8f7268d3b083186fc164c025c664cc2.dir
+      size: 26009
+      nfiles: 4
+  train:
+    cmd: python src/ch24m577_end_term_project_task_2_3.py
+    deps:
+    - path: data/processed/titanic_train_processed.parquet
+      hash: md5
+      md5: 65ab0f34ee0d49a40641ee93690aff13.dir
+      size: 26009
+      nfiles: 4
+    - path: src/ch24m577_end_term_project_task_2_3.py
+      hash: md5
+      md5: f595f77af602c890202e05e369817769
+      size: 7650
+      isexec: true
+    outs:
+    - path: metrics/confusion_matrix.csv
+      hash: md5
+      md5: 1a81222abe84308fbace32f8da039941
+      size: 46
+      isexec: true
+    - path: metrics/feature_importance.csv
+      hash: md5
+      md5: 46baa8118a19f5eab2d723867b5bf154
+      size: 301
+      isexec: true
+    - path: metrics/metrics.json
+      hash: md5
+      md5: e60e00dfa06f8aa887cd9b90bb302fed
+      size: 93
+      isexec: true
+    - path: models/
+      hash: md5
+      md5: cace0e9d6cff55ca5e1c1ffa0c52eec9.dir
+      size: 49101
+      nfiles: 12
+  drift_and_retrain:
+    cmd: python src/ch24m577_end_term_project_task_5_drift_and_retrain.py
+    deps:
+    - path: data/raw/test.csv
+      hash: md5
+      md5: 7533b82eae4b582610cbd68aa636b017
+      size: 28629
+      isexec: true
+    - path: data/raw/train.csv
+      hash: md5
+      md5: 2309cc5f04782ed9bb6016d9f4e381cf
+      size: 61194
+      isexec: true
+    - path: src/ch24m577_end_term_project_task_5_drift_and_retrain.py
+      hash: md5
+      md5: 45b8a742c356707259b164f675aadd84
+      size: 4910
+      isexec: true
+    outs:
+    - path: artifacts/drift_report.txt
+      hash: md5
+      md5: edaedb6ba330f966f83972daeeedf7dc
+      size: 383
+      isexec: true

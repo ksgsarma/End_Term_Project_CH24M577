@@ -1,0 +1,14 @@
+artifact_uri: file:///mnt/c/Users/ksgsa/End_Term_Project/mlruns/704161584117973629/bded9611aa0d4256b014e5b30ab83c3e/artifacts
+end_time: 1756719205857
+entry_point_name: ''
+experiment_id: '704161584117973629'
+lifecycle_stage: active
+run_id: bded9611aa0d4256b014e5b30ab83c3e
+run_name: carefree-grouse-787
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756719185569
+status: 3
+tags: []
+user_id: ksgsa

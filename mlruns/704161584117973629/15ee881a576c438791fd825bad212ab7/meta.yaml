@@ -1,0 +1,14 @@
+artifact_uri: file:///mnt/c/Users/ksgsa/End_Term_Project/mlruns/704161584117973629/15ee881a576c438791fd825bad212ab7/artifacts
+end_time: 1756682844778
+entry_point_name: ''
+experiment_id: '704161584117973629'
+lifecycle_stage: active
+run_id: 15ee881a576c438791fd825bad212ab7
+run_name: salty-colt-645
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1756682823070
+status: 3
+tags: []
+user_id: ksgsa
